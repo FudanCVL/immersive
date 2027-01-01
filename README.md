@@ -21,3 +21,17 @@ Select a preview for the full 10-second clip. Headphones recommended.
 | [MP4 with sound](OmniMerse/assets/cabin.mp4?raw=true) | [MP4 with sound](OmniMerse/assets/concert.mp4?raw=true) | [MP4 with sound](OmniMerse/assets/standoff.mp4?raw=true) |
 
 [Explore the method and results →](OmniMerse/)
+
+## Citation
+
+If you use OmniMerse in your research, please cite our [technical report](OmniMerse/OmniMerse_Paper.pdf).
+
+```bibtex
+@techreport{wang2027omnimerse,
+  title       = {Immersive Audio-Video Generation from Text},
+  author      = {Wang, Yaoting and Zhang, Zipei and Zhou, Yun and Ding, Henghui},
+  institution = {Fudan University},
+  year        = {2027},
+  url         = {https://github.com/FudanCVL/immersive/blob/main/OmniMerse/OmniMerse_Paper.pdf}
+}
+```
