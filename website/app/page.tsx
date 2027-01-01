@@ -18,7 +18,7 @@ export default function HomePage() {
       <section className="intro page-shell" id="about">
         <div className="section-label">01 <span /> ABOUT OMNIMERSE</div>
         <div className="intro-content">
-          <h2>One prompt. <span>A 360° video with spatial audio.</span></h2>
+          <h2>One prompt. <span>360° video.</span> <span>Spatial audio.</span></h2>
           <div className="intro-copy">
             <p>OmniMerse generates panoramic video and stereo sound together. It then uses features from the generator to place sounds around the listener in a four-channel Ambisonic sound field.</p>
             <a href={results} className="inline-link">Method and results ↗</a>
