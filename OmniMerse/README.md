@@ -13,18 +13,18 @@ Imagine facing the musician and then turning toward the sea. The music should mo
 
 ## Generated videos
 
-Each silent preview links to the full panoramic video (768 × 384, 24 fps). The MP4s use a fixed listening direction, with binaural audio rendered from the generated four-channel sound field. Listen with headphones.
+Each preview opens the original 768 × 384 panorama. The 3072 × 1536 versions use two passes of DFR spatial refinement, which can change fine details. Both versions play at 24 fps and share the same audio. The MP4s use a fixed listening direction, with binaural audio rendered from the generated four-channel sound field. Listen with headphones.
 
 | Church orchestra | Seaside market | Town square |
 | :---: | :---: | :---: |
 | [![Church orchestra preview](assets/orchestra.gif)](assets/orchestra.mp4?raw=true) | [![Seaside market preview](assets/seaside.gif)](assets/seaside.mp4?raw=true) | [![Town square preview](assets/square.gif)](assets/square.mp4?raw=true) |
-| [MP4 with sound](assets/orchestra.mp4?raw=true) | [MP4 with sound](assets/seaside.mp4?raw=true) | [MP4 with sound](assets/square.mp4?raw=true) |
+| [Original MP4](assets/orchestra.mp4?raw=true) · [3072×1536 MP4](assets/3072/orchestra.mp4?raw=true) | [Original MP4](assets/seaside.mp4?raw=true) · [3072×1536 MP4](assets/3072/seaside.mp4?raw=true) | [Original MP4](assets/square.mp4?raw=true) · [3072×1536 MP4](assets/3072/square.mp4?raw=true) |
 | “A woman in a navy gown sings operatically from an open score” | “At a seaside market at sunset, a woman seated on a wooden chair on the left plays an acoustic guitar resting across her lap.” | “Loud, resonant bell tolls from the clock tower recur throughout” |
 
 | Cabin studio | Concert hall | Cyberpunk standoff |
 | :---: | :---: | :---: |
 | [![Cabin studio preview](assets/cabin.gif)](assets/cabin.mp4?raw=true) | [![Concert hall preview](assets/concert.gif)](assets/concert.mp4?raw=true) | [![Cyberpunk standoff preview](assets/standoff.gif)](assets/standoff.mp4?raw=true) |
-| [MP4 with sound](assets/cabin.mp4?raw=true) | [MP4 with sound](assets/concert.mp4?raw=true) | [MP4 with sound](assets/standoff.mp4?raw=true) |
+| [Original MP4](assets/cabin.mp4?raw=true) · [3072×1536 MP4](assets/3072/cabin.mp4?raw=true) | [Original MP4](assets/concert.mp4?raw=true) · [3072×1536 MP4](assets/3072/concert.mp4?raw=true) | [Original MP4](assets/standoff.mp4?raw=true) · [3072×1536 MP4](assets/3072/standoff.mp4?raw=true) |
 | “a man wearing over-ear headphones works at an illuminated music setup with a sunburst electric guitar hanging from his shoulder” | “An orchestra performs on a wooden stage in a large concert hall facing rows of empty burgundy seats” | “On a rain-soaked street in a cyberpunk city at night, a tall alien warrior on the left faces a heavily armored combat robot on the right across a narrow strip of wet pavement.” |
 
 *The quoted lines are excerpts from the generation prompts.*
