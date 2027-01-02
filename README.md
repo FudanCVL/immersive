@@ -2,6 +2,8 @@
 
 **Immersive Audio-Video Generation from Text**
 
+[![Project Website](https://img.shields.io/badge/Project%20Website-12665F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fudancvl.github.io/immersive/)
+
 OmniMerse turns a single text prompt into a 360° video with spatial audio. Viewers can look around the scene and hear where sounds come from.
 
 [![A seaside market at sunset, with music, conversation, and waves arriving from different directions](OmniMerse/assets/teaser.png)](OmniMerse/)
